@@ -1,4 +1,4 @@
-# 📊 Pharmaceutial Sales Analysis | Excel
+# 📊 Pharmaceutial Sales Analysis
 This project presents a comprehensive analysis of pharmaceutical sales data across 2017 and 2018, aimed at uncovering key revenue drivers, product performance, and regional sales trends.
 
 ## 🔍Overview
