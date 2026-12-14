@@ -1,4 +1,4 @@
-# 📊 Pharmaceutial Sales Analysis
+# 📊 Pharmaceutical Sales Analysis
 This project presents a comprehensive analysis of pharmaceutical sales data across 2017 and 2018, aimed at uncovering key revenue drivers, product performance, and regional sales trends.
 
 ## 🔍Overview
@@ -180,4 +180,4 @@ These insights provide a foundation for improving product strategy, stabilising 
 - [**View Excel Project File (.xlsx)**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)–  Contains the complete Excel workbook, including data cleaning (Power Query), structured analysis (PivotTables), and a fully developed interactive dashboard.
 - [**Dashboard Preview**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png) – Snapshot of the final dashboard highlighting key insights and performance metrics.
 - [**View Full Repository**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis) – Access the full project, including documentation, images, and analysis breakdown.
-- [_Back to Top_](#Pharmaceutical_Sales_Analysis) - Project Overview and Documentation.
+- [_Back to Top_](#pharmaceutical_sales_analysis) - Project Overview and Documentation.
