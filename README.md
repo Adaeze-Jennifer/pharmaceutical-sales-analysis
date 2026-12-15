@@ -119,7 +119,7 @@ A single-page dashboard that brings all five analyses together:
 | **[pharmaceutical_sales_analysis.xlsx](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)** | Complete Excel workbook including data cleaning (Power Query), PivotTable analysis, and the final single-page dashboard. |
 | **[images/](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/tree/main/images)** | Folder containing all 4 individual chart visuals (`01`–`04`) plus the full dashboard screenshot. |
 | **[pharmaceutical_sales_dashboard.png](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/images/pharmaceutical_sales_dashboard.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
-| **[README.md](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
+| **[README.md](#top)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 
 [_Back to Top_](#top)
