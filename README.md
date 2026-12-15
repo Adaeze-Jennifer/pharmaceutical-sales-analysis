@@ -83,14 +83,14 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 - **Revenue comes from two routes:** high volume at lower prices, and low volume at premium prices. Negative quantities in the data show returns or adjustments, so price and volume need to be read together.
 
 ## ⚠️Limitations
-[!Note]
+>[!Note]
 >Two years of data cannot confirm seasonality, so the monthly pattern may not repeat.
 >
 >The cause of the negative sales values (returns, pricing or data entry) is not confirmed from the data.
 >
 >The data covers two countries only, so findings do not describe the wider market.
 >
-ASP is a descriptive measure of the pricing and volume mix, not a test of what drives sales.
+>ASP is a descriptive measure of the pricing and volume mix, not a test of what drives sales.
 
 ## 📊Dashboard features
 A single-page dashboard that brings all five analyses together:
