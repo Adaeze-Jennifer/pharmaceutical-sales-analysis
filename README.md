@@ -96,8 +96,8 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 A single-page dashboard that brings all five analyses together:
 - **KPI cards:** total sales, Average Selling Price (ASP) and the lowest-performing product
 - **Top 10 products** by sales (bar chart)
-- **Country performance:** Poland vs Germany (Pie chart)
-- **Sales trend:** yearly and monthly line charts (Line chart)
+- **Country performance:** Poland vs Germany (column chart)
+- **Sales trend:** yearly and monthly line charts (Area & Line charts respectively)
 
 ## 📂Repository Structure
 
