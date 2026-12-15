@@ -12,13 +12,6 @@ An Excel analysis of pharmaceutical sales across Poland and Germany in 2017 and 
 * **Uneven months:** sales peak in **January** and **October** and fall in **April** and **November.**
 * **A product with negative sales:** Immurenol Temarate sits at **-€35,451,** which points to returns, pricing issues or data problems worth investigating.
 
-## ❓Business Questions
-- Which products generate the highest total sales?
-- Which country performs best in terms of sales?
-- How does sales performance change over time?
-- What are the top and bottom performing products?
-- What is the total sales value across the dataset?
-
 ## 🛠Tools
 `Microsoft Excel`(Power Query, PivotTables, charts and KPI cards).
 
