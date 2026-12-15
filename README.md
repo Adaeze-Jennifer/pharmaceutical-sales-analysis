@@ -19,12 +19,6 @@ An Excel analysis of pharmaceutical sales across Poland and Germany in 2017 and 
 - What are the top and bottom performing products?
 - What is the total sales value across the dataset?
 
-## 📚Dataset Description
-- **Source:** Brain Pharmacy Dataset
-- _Time Period: 2017 – 2018_
-- _Data Type: Transactional Sales Data_
-- **Key Fields/Columns:** Distributor, Customer Name, City, Country, Channel, Sub-channel, Product Name, Product Class, Quantity, Price, Sales Revenue, Month, Year, Sales Rep, Manager, Sales Team
-
 ## 🛠Tools
 `Microsoft Excel`(Power Query, PivotTables, charts and KPI cards).
 
