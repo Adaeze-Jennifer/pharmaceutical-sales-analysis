@@ -51,7 +51,7 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 | 4   | **Yearly trend**            | €502,404 (2017) to €579,656 (2018), +15.4%                                                                                    |
 | 5   | **Monthly trend**           | Peaks in January and October, lows in April and November                                                                      |
 | 6   | **Top and bottom products** | Best: Ribabyclor (€234,500). Worst: Immurenol Temarate (-€35,451)                                                             |
-| 7   | **Pricing vs volume (ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
+| 7   | **Pricing vs volume&nbsp(ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
 
 <details>
 <Summary><Strong>See the Charts</Strong></Summary>
@@ -121,5 +121,11 @@ A single-page dashboard that brings all five analyses together:
 | **[pharmaceutical_sales_dashboard.png](https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/images/pharmaceutical_sales_dashboard.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
 | **[README.md](#top)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
+### 👤 Contact & Connection
+> **Name** Adaeze Jennifer Onuigbo
+> 
+> **Role** Data Analyst & Business Intelligence Analyst
+> 
+> **Connect** [Email](mailto:adaezeonuigbo15@gmail.com) | [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) | [GitHub](https://github.com/Adaeze-Jennifer) |
 
 [_Back to Top_](#top)
