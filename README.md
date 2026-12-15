@@ -100,9 +100,10 @@ A single-page dashboard that brings all five analyses together:
 - **Sales trend:** yearly and monthly line charts (Line chart)
 
 ## 📒Project File
-- [**View Excel Project File (.xlsx)**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)–  Contains the complete Excel workbook, including data cleaning (Power Query), structured analysis (PivotTables), and a fully developed interactive dashboard.
-- [**Dashboard Preview**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png) – Snapshot of the final dashboard highlighting key insights and performance metrics.
-- [**View Full Repository**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis) – Access the full project, including documentation, images, and analysis breakdown.
-
+| File / Folder | Description |
+| :--- | :--- |
+| **[`pharmaceutical_sales_analysis.xlsx`]((https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)** | Complete Excel workbook including data cleaning (Power Query), PivotTable analysis, and the final single-page dashboard. |
+| **[`images/`](https://github.com)** | Folder containing all 4 individual chart visuals (`01`–`04`) plus the full dashboard screenshot. |
+| **[`pharmaceutical_sales_dashboard_screenshot.png`](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
 
 [_Back to Top_](#top)
