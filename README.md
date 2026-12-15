@@ -53,9 +53,9 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 | 6   | **Top and bottom products** | Best: Ribabyclor (€234,500). Worst: Immurenol Temarate (-€35,451)                                                             |
 | 7   | **Pricing vs volume (ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
 
-<Summary>See the Charts</Summary>
 <details>
-  
+<Summary><Strong>See the Charts</Strong></Summary>
+
 ### Country Performance
 ![Country Performance](images/01_country_performance.png)
 
