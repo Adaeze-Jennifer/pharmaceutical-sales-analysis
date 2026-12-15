@@ -1,30 +1,16 @@
-# 📊 Pharmaceutical Sales Analysis
-This project presents a comprehensive analysis of pharmaceutical sales data across 2017 and 2018, aimed at uncovering key revenue drivers, product performance, and regional sales trends.
-
-## 🔍Overview
-The dataset contains detailed pharmaceutical sales records across distributors, customers, products, and regions.
-The analysis was conducted entirely in Microsoft Excel using;
-- Power query editor
-- PivotTables
-- And visualisations to transform raw transactional data into actionable business insights.
-
-Five core business questions were addressed, each supported by dedicated PivotTables and charts. A consolidated dashboard was also developed to provide a high-level overview of all insights in a single view.
-
-## 📊 Dashboard Preview
-A consolidated view of all key analyses and insights.
+# Pharmaceutical Sales Analysis | Excel 📊
+An Excel analysis of pharmaceutical sales across Poland and Germany in 2017 and 2018, built to show which products, countries and months drive revenue and where the business is exposed.
 
 <p align="center">
   <img src="images/dashboard_screenshot.png" width="2000">
 </p>
 
-## 🎯 Objectives
-The analysis was guided by the following business questions:
-- Analyse sales data to identify high-performing products and revenue drivers
-- Evaluate country-level performance and regional contribution to revenue
-- Examine sales trends over time (yearly and monthly)
-- Identify top and bottom performing products
-- Calculate total revenue and assess overall business performance
-- Develop a dashboard for clear and interactive insight presentation
+## 📌Highlights
+* **Total sales:** **€1,082,060,** up **15.4%** from €502,404 in 2017 to €579,656 in 2018.
+* **One product carries the business:** Ribabyclor earns **€234,500,** about **21.7%** of all revenue.
+* **Two near-equal markets:** Poland (€545,868) is only slightly ahead of Germany (€536,192).
+* **Uneven months:** sales peak in **January** and **October** and fall in **April** and **November.**
+* **A product with negative sales:** Immurenol Temarate sits at **-€35,451,** which points to returns, pricing issues or data problems worth investigating.
 
 ## ❓Business Questions
 - Which products generate the highest total sales?
@@ -39,145 +25,97 @@ The analysis was guided by the following business questions:
 - _Data Type: Transactional Sales Data_
 - **Key Fields/Columns:** Distributor, Customer Name, City, Country, Channel, Sub-channel, Product Name, Product Class, Quantity, Price, Sales Revenue, Month, Year, Sales Rep, Manager, Sales Team
 
-## 🛠Tools & Technologies Used
-- Microsoft Excel
-   - Power Query (Data Cleaning & Transformation)
-   - PivotTables
-   - Charts (Bar, Line, KPI visuals)
+## 🛠Tools
+`Microsoft Excel`(Power Query, PivotTables, charts and KPI cards).
 
-## 🧹Data Cleaning and Preperation (Power Query)
-- Removed duplicate records
-- Handled missing values
-- Corrected data types (dates, currency, numeric fields)
-- Standardised inconsistent text formats
-- Cleaned trailing spaces and formatting issues
-- Verified Month and Year fields for time-based analysis
-- Identified anomalies (negative sales values)
+## ❓Business problem
+Healthy total sales can hide dependence on a single product, uneven months and weak performers. This project analyses two years of sales and answers three questions for the business:
+- Which products and countries drive revenue?
+- How does performance change over time?
+- Which products perform best and worst?
+
+ ## 🔍Project scope & methodology
+ |        **Step**        |                                                                                                 **Details**                                                                                                 |
+|:-----------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Business&nbsp;case**     | Understand what drives revenue and where it is at risk, so the business can protect sales and fix weak products.                                                                                            |
+| **Stakeholders**       | **Sales / Commercial leadership** (targets and country performance), **Product / Portfolio managers** (range and underperformers), and **Distribution / Supply chain** (availability of key products).      |
+| **Measurement&nbsp;plan**  | Track total sales, sales by product and country, yearly and monthly trends, top and bottom products, and Average Selling Price (ASP).                                                                       |
+| **Data&nbsp;preparation**  | In Power Query: removed duplicates, handled missing values, corrected data types (dates, currency, numbers), standardised text, trimmed spaces, verified Month and Year, and flagged negative sales values. |
+| **Data&nbsp;structure**    | One row per sales transaction, covering distributor, customer, location, channel, product, quantity, price, revenue and sales team.                                                                         |
+| **Analysis&nbsp;&amp;&nbsp;visuals** | Five PivotTable analyses, each on its own worksheet with charts or KPI cards, combined into one dashboard. An ASP analysis was added beyond the brief.                                                      |
+
+## 📚Dataset
+- **Source:** Brain Pharmacy Dataset (transactional sales data, 2017 to 2018). Add the source link here.
+- **Fields:** `Distributor`, `Customer Name`, `City`, `Country`, `Channel`, `Sub-channel`, `Product Name`, `Product Class`, `Quantity`, `Price`, `Sales Revenue`, `Month`, `Year`, `Sales Rep`, `Manager`, `Sales Team`.
+
+## ☑️Business questions answered
+- Which products generate the highest total sales?
+- Which country performs best?
+- How does sales performance change over time?
+- What are the top and bottom performing products?
+- What is the total sales value across the dataset?
   
-## 📈Key Trends Discovered
-### 1. Product Revenue Concentration
-Sales are heavily concentrated in a single product. Ribabyclor alone contributes **approximately 21.7% of total revenue,** significantly outperforming all other products.
-This level of concentration introduces product dependency risk, where overall revenue performance becomes highly sensitive to the availability, pricing, or demand fluctuations of a single product.
+## 📈Key Analytical Findings
+| S/N |           **Area**          |                                                           **Result**                                                          |
+|:---:|:----------------------------|:------------------------------------------------------------------------------------------------------------------------------|
+| 1   | **Total sales**             | €1,082,060 across both years                                                                                                  |
+| 2   | **Product concentration**   | Ribabyclor: €234,500, about 21.7% of revenue                                                                                  |
+| 3   | **Countries**               | Poland €545,868, Germany €536,192                                                                                             |
+| 4   | **Yearly trend**            | €502,404 (2017) to €579,656 (2018), +15.4%                                                                                    |
+| 5   | **Monthly trend**           | Peaks in January and October, lows in April and November                                                                      |
+| 6   | **Top and bottom products** | Best: Ribabyclor (€234,500). Worst: Immurenol Temarate (-€35,451)                                                             |
+| 7   | **Pricing vs volume (ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
 
-### 2. Country Performance
-Poland is the top-performing country with €545,868, slightly ahead of Germany (€536,192).
-Revenue distribution is nearly equal across both countries, indicating a balanced market presence but limited regional differentiation or dominance.
-
+<Summary>See the Charts</Summary>
+<details>
+  
+### Country Performance
 ![Country Performance](images/01_country_performance.png)
 
-### 3. Sales Trend Over Time
-Total sales increased from €502,404 in 2017 to €579,656 in 2018 (+15.4% growth).
-
+### Yearly Sales Trend
 ![Yearly Sales Trend](images/02_yearly_sales_trend.png)
 
-Despite overall growth, monthly performance is uneven.
-
+## Monthly Sales Trend
 ![Monthly Sales Trend](images/03_monthly_sales_trend.png)
-- Peak month : **January and October**
-- Low month : **April and November**
-This indicates **seasonality or inconsistent demand cycles,** rather than stable growth throughout the year.
 
-### 4. Product Performance Gap
-There is a significant disparity between top and bottom-performing products. To clearly communicate both extremes, the analysis separates high-performing products (visualised in the Top 10 chart) from the lowest-performing product (highlighted via KPI cards in the dashboard):
-
-Top: **Ribabyclor (€234,500)**
-
-Bottom: **Immurenol Temarate (-€35,451)**
-
-Negative sales values suggest returns, pricing issues, or operational inefficiencies, and highlight potential weaknesses in product lifecycle management.
-
+## Product Performance
 ![Product Performance](images/04_product_performance.png)
-### 5. Total Revenue Performance
-Total sales across the dataset amount to **€1,082,060.**
-This represents the overall business performance across both countries over the two-year period and provides a benchmark for future growth analysis.
-
-## 📈 Trends and Behavioural Patterns
-Sales performance shows a clear growth trajectory, but the pattern is structurally inconsistent.
-
-While overall revenue increased year-on-year, the concentration of sales in specific months suggests that performance is driven by periodic spikes rather than sustained demand. This could be influenced by: 
-- Promotional campaigns
-- Bulk distributor purchases
-- Seasonal demand cycles
-
-The strong dominance of Ribabyclor indicates that product-market fit is not evenly distributed across the portfolio. Most products contribute marginally, suggesting:
-- Weak positioning
-- Low demand
-- Or inadequate distribution strategies
-
-From a regional perspective, the near-equal performance of Poland and Germany indicates stable market penetration, but also reveals a lack of aggressive expansion or differentiation strategy in either market.
-
-## 📊 Dashboard Development (Project Requirements)
-To address the business questions, five structured analyses were developed using PivotTables and visualisations:
-
-- Product Sales Analysis – Identified top revenue-generating products
-- Country Performance – Compared sales across regions
-- Sales Trend (Yearly & Monthly) – Evaluated performance over time
-- Top & Bottom Products – Highlighted best and worst performers
-- Sales Summary (KPI) – Presented total revenue
   
-Each analysis was built on a dedicated worksheet and supported with appropriate chart visualisations. The dashboard preview above provides a consolidated view of these analyses.
+</details>
 
-## ⭐ Exploratory Analysis (Beyond Project Requirements)
-
-In addition to the core project requirements, an analysis of **Average Selling Price (ASP)** was conducted to better understand the relationship between pricing, sales volume, and revenue performance.
-
-ASP was calculated as total sales revenue divided by total quantity sold, and is presented as a KPI in the dashboard.
-
-The analysis reveals a clear distinction between **volume-driven** and **price-driven** revenue patterns within the dataset. Some products generate high revenue through large sales volumes at relatively lower prices, while others are sold in much smaller quantities but at significantly higher prices.
-
-For example, several transactions involve very high quantities (e.g. 100–500 units) at moderate price levels, indicating bulk sales or high-demand products. In contrast, other transactions reflect low quantities (1–5 units) with high unit prices (above €700), suggesting premium or specialised products with limited demand.
-
-Additionally, the presence of negative quantities in the dataset highlights product returns or adjustments, further reinforcing the need to interpret revenue performance alongside both pricing and volume dynamics.
-
-This analysis provides a deeper understanding of how revenue is generated, showing that **high revenue is not solely driven by price, but by a combination of pricing strategy and sales volume.**
+## 📊Insights & Business Implications
+- **Revenue depends heavily on one product.** If Ribabyclor's supply, price or demand changes, total sales move with it.
+- **Growth is uneven.** Sales rose year on year, but they are concentrated in certain months, which could reflect promotions, bulk distributor orders or seasonal demand.
+- **Both markets are stable but similar.** Poland and Germany contribute almost the same amount, so neither shows a clear lead to build on.
+- **Revenue comes from two routes:** high volume at lower prices, and low volume at premium prices. Negative quantities in the data show returns or adjustments, so price and volume need to be read together.
 
 ## 💡Recommendations
-### **Reduce Product Dependency Risk**
-  
-Ribabyclor drives a disproportionate share of revenue. The business should:
-- Strengthen supply chain reliability for this product
-- Simultaneously invest in diversifying revenue across other products
-  
-### **Investigate Negative Revenue Products**
-Immediate investigation is required for:
-- Immurenol Temarate
-- Raparidol
+- **Revenue depends heavily on one product.** If Ribabyclor's supply, price or demand changes, total sales move with it.
+- **Growth is uneven.** Sales rose year on year, but they are concentrated in certain months, which could reflect promotions, bulk distributor orders or seasonal demand.
+- **Both markets are stable but similar.** Poland and Germany contribute almost the same amount, so neither shows a clear lead to build on.
+- **Revenue comes from two routes:** high volume at lower prices, and low volume at premium prices. Negative quantities in the data show returns or adjustments, so price and volume need to be read together.
 
- _Focus areas:_
-  - Return rates
-  - Pricing errors
-  - Distributor issues
-  - Data entry accuracy
-  
-### **Optimise Low-Performing Products**
-  
-Products with consistently low or negative performance should be:
-- Repositioned
-- Bundled with high-performing products
-- Or potentially discontinued
+## ⚠️Limitations
+[!Note]
+>Two years of data cannot confirm seasonality, so the monthly pattern may not repeat.
+>
+>The cause of the negative sales values (returns, pricing or data entry) is not confirmed from the data.
+>
+>The data covers two countries only, so findings do not describe the wider market.
+>
+ASP is a descriptive measure of the pricing and volume mix, not a test of what drives sales.
 
-### **Address Seasonal Sales Volatility**
-  
-Low-performing months (April, November) require targeted intervention:
-  - Promotional campaigns
-  - Distributor incentives
-  - Demand stimulation strategies
+## 📊Dashboard features
+A single-page dashboard that brings all five analyses together:
+- **KPI cards:** total sales, Average Selling Price (ASP) and the lowest-performing product
+- **Top 10 products** by sales (bar chart)
+- **Country performance:** Poland vs Germany (Pie chart)
+- **Sales trend:** yearly and monthly line charts (Line chart)
 
-### **Strengthen Market Expansion Strategy**
-  
-With Poland and Germany performing almost equally, growth will require:
-- Deeper penetration in high-performing regions
-- Exploration of new markets
-- Or differentiated strategies per country
-
-
-## Conclusion
-This project demonstrates the ability to clean, analyse, and interpret structured sales data using Excel. Beyond answering key business questions, the analysis highlights deeper patterns in product dependency, seasonal performance, and revenue distribution.
-
-These insights provide a foundation for improving product strategy, stabilising revenue, and supporting data-driven decision-making.
-
-## 📒Project Notebook 
+## 📒Project File
 - [**View Excel Project File (.xlsx)**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)–  Contains the complete Excel workbook, including data cleaning (Power Query), structured analysis (PivotTables), and a fully developed interactive dashboard.
 - [**Dashboard Preview**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png) – Snapshot of the final dashboard highlighting key insights and performance metrics.
 - [**View Full Repository**](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis) – Access the full project, including documentation, images, and analysis breakdown.
-- [_Back to Top_](#top)
+
+
+[_Back to Top_](#top)
