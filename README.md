@@ -2,7 +2,7 @@
 An Excel analysis of pharmaceutical sales across Poland and Germany in 2017 and 2018, built to show which products, countries and months drive revenue and where the business is exposed.
 
 <p align="center">
-  <img src="images/dashboard_screenshot.png" width="2000">
+  <img src="images/pharmaceutical_sales_dashboard.png" width="2000">
 </p>
 
 ## 📌Highlights
@@ -118,7 +118,7 @@ A single-page dashboard that brings all five analyses together:
 | :--- | :--- |
 | **[pharmaceutical_sales_analysis.xlsx](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)** | Complete Excel workbook including data cleaning (Power Query), PivotTable analysis, and the final single-page dashboard. |
 | **[images/](https://github.com)** | Folder containing all 4 individual chart visuals (`01`–`04`) plus the full dashboard screenshot. |
-| **[pharmaceutical_sales_dashboard.png](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
+| **[pharmaceutical_sales_dashboard.png](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/pharmaceutical_sales_dashboard.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
 | **[README.md](https:/https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 
