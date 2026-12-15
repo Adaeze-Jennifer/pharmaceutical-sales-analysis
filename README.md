@@ -51,7 +51,7 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 | 4   | **Yearly trend**            | €502,404 (2017) to €579,656 (2018), +15.4%                                                                                    |
 | 5   | **Monthly trend**           | Peaks in January and October, lows in April and November                                                                      |
 | 6   | **Top and bottom products** | Best: Ribabyclor (€234,500). Worst: Immurenol Temarate (-€35,451)                                                             |
-| 7   | **Pricing vs volume&nbsp(ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
+| 7   | **Pricing vs volume&nbsp;(ASP)** | Some revenue comes from bulk orders of 100 to 500 units at moderate prices, other revenue from 1 to 5 units priced above €700 |
 
 <details>
 <Summary><Strong>See the Charts</Strong></Summary>
