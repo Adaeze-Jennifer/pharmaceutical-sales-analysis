@@ -46,7 +46,7 @@ Healthy total sales can hide dependence on a single product, uneven months and w
 | S/N |           **Area**          |                                                           **Result**                                                          |
 |:---:|:----------------------------|:------------------------------------------------------------------------------------------------------------------------------|
 | 1   | **Total sales**             | €1,082,060 across both years                                                                                                  |
-| 2   | **Product concentration**   | Ribabyclor: €234,500, about 21.7% of revenue                                                                                  |
+| 2   | **Product&nbsp;concentration**   | Ribabyclor: €234,500, about 21.7% of revenue                                                                                  |
 | 3   | **Countries**               | Poland €545,868, Germany €536,192                                                                                             |
 | 4   | **Yearly trend**            | €502,404 (2017) to €579,656 (2018), +15.4%                                                                                    |
 | 5   | **Monthly trend**           | Peaks in January and October, lows in April and November                                                                      |
@@ -116,9 +116,9 @@ A single-page dashboard that brings all five analyses together:
 ## 📒Project File
 | File / Folder | Description |
 | :--- | :--- |
-| **[`pharmaceutical_sales_analysis.xlsx`](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)** | Complete Excel workbook including data cleaning (Power Query), PivotTable analysis, and the final single-page dashboard. |
-| **[`images/`](https://github.com)** | Folder containing all 4 individual chart visuals (`01`–`04`) plus the full dashboard screenshot. |
-| **[`pharmaceutical_sales_dashboard_screenshot.png`](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
+| **[pharmaceutical_sales_analysis.xlsx](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/project%20files/pharmaceutical_sales_analysis.xlsx)** | Complete Excel workbook including data cleaning (Power Query), PivotTable analysis, and the final single-page dashboard. |
+| **[images/](https://github.com)** | Folder containing all 4 individual chart visuals (`01`–`04`) plus the full dashboard screenshot. |
+| **[pharmaceutical_sales_dashboard_screenshot.png](https://github.com/Adaeze-Jennifer/Pharmaceutical_Sales_Analysis/blob/main/images/dashboard_screenshot.png)** | Snapshot of the final single-page dashboard highlighting key KPIs and performance metrics. |
 | **[README.md](https:/https://github.com/Adaeze-Jennifer/pharmaceutical-sales-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 
